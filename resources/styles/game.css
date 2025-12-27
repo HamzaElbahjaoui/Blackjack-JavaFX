@@ -1,0 +1,75 @@
+/* Style pour tous les labels (texte blanc avec ombre) */
+/* Style pour tous les labels (texte blanc avec ombre) */
+.game-label {
+    -fx-font-size: 18px; /* Un peu plus grand */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    
+    /* Ombre portée plus forte pour une meilleure lisibilité */
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.9), 8, 0.0, 0, 3);
+}
+
+/* Style spécifique pour le message central (texte jaune) */
+#message-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: yellow;
+    -fx-font-size: 18px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.8), 5, 0.0, 0, 2);
+}
+
+/* Style pour les boutons (Piocher, Rester, Miser) */
+.game-button {
+    -fx-background-color: linear-gradient(from 0% 0% to 0% 100%, #a90329 0%, #8f0222 44%, #6d0019 100%);
+    -fx-background-radius: 8;
+    -fx-border-color: #c9a474; /* Bordure dorée pâle */
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    
+    /* Ombre portée pour un effet 3D */
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.6), 10, 0.0, 0, 3);
+}
+
+/* Effet au survol des boutons */
+.game-button:hover {
+    /* Léger éclaircissement au survol */
+    -fx-background-color: linear-gradient(from 0% 0% to 0% 100%, #c1032f 0%, #a20227 44%, #7f001e 100%);
+    -fx-border-color: #FFD700; /* Bordure dorée brillante */
+    -fx-cursor: hand;
+}
+
+/* Style pour le champ de mise */
+#mise-field {
+    -fx-background-color: rgba(0, 0, 0, 0.5);
+    -fx-text-fill: yellow; /* Texte en jaune */
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-border-color: rgba(255, 255, 255, 0.8);
+    -fx-border-radius: 5;
+    -fx-border-width: 2;
+    -fx-alignment: CENTER; /* Centre le texte (ex: 100) */
+}
+/* NOUVEAU STYLE POUR LE PANNEAU DE SOLDE */
+
+/* STYLE POUR LE CADRE BRILLANT DU SOLDE */
+
+/* NOUVEAU STYLE (RÉUTILISABLE) POUR LES CADRES BRILLANTS */
+
+.glowing-frame {
+    -fx-background-color: transparent;
+    -fx-padding: 5px 15px 5px 15px;
+    -fx-background-radius: 25;
+    -fx-border-color: #fca311;
+    -fx-border-width: 2;
+    -fx-border-radius: 25;
+    -fx-effect: dropshadow(gaussian, #ffe033, 20, 0.0, 0, 0);
+}
+
+.glowing-frame-text {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.8), 5, 0.0, 0, 1);
+}

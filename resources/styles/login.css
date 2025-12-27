@@ -1,0 +1,54 @@
+/* Style pour le panneau de connexion principal */
+#login-panel {
+    -fx-background-color: rgba(0, 0, 0, 0.6); /* Fond noir semi-transparent */
+    -fx-background-radius: 10; /* Bords arrondis */
+    -fx-padding: 30px;
+    
+    /* Ombre portée pour donner de la profondeur */
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 15, 0.0, 0, 0);
+}
+
+/* Style pour les labels (texte blanc) */
+.login-label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* Style pour le titre */
+#login-title {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+/* Style pour les champs de texte */
+.login-field {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-background-radius: 5;
+    -fx-border-color: rgba(255, 255, 255, 0.3);
+    -fx-border-radius: 5;
+}
+
+/* Style pour les boutons */
+.login-button {
+    -fx-background-color: #fca311; /* Une couleur "casino" (or/orange) */
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 5;
+}
+
+/* Effet au survol (hover) du bouton */
+.login-button:hover {
+    -fx-background-color: #ffc300; /* Plus clair au survol */
+    -fx-cursor: hand; /* Curseur main */
+}
+
+/* Style pour le message d'erreur */
+#message-action {
+    -fx-text-fill: #ff4d4d; /* Rouge pour les erreurs */
+    -fx-font-weight: bold;
+}
